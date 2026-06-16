@@ -1,0 +1,23 @@
+body{
+    text-align: center;
+}
+#board{
+    background-color: rgb(171, 234, 255);
+    border-bottom: 30px solid rgb(128, 214, 128);
+}
+button{
+    width: 160px;
+    height: 45px;
+    font-size: 18px;
+    font-weight: 600;
+    margin-top: 20px;
+    background-color: chartreuse;
+    color: darkgreen;
+    border: none;
+    border-radius:8px;
+}
+
+button:hover{
+    background-color: aquamarine;
+    color: darkcyan;
+}
